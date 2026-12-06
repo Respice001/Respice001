@@ -4,9 +4,9 @@
 
 ## About me
 
-環境化学分析、公衆衛生検査分野の技術者です。
+環境化学分析、衛生試験分野の技術者です。
 
-室蘭工業大学工学部を卒業後、2013年から民間の環境分析機関に勤務しています。環境試料や飲食物試料の採取、化学分析、現地測定、精度管理、計量管理、技術相談などの業務を経験してきました。現在は計測部門の係長および所属とは別の課の大気分野の計量管理者を務めています。
+室蘭工業大学工学部を卒業後、2013年から民間の受託分析機関に勤務しています。環境試料や飲食物等の試料の採取、化学分析、現地測定、精度管理、計量管理、技術相談などの業務を経験してきました。現在は計測部門の係長および所属とは別の課である大気分野の計量管理者を務めています。
 
 特に関心があるのは、測定・分析によって得られたデータを用いて、対象となる現象の理解や技術的課題の解決につなげることです。
 
@@ -30,6 +30,7 @@
 
 - 老化に伴う生体の分子・細胞・組織レベルの変化
 - トランスクリプトーム解析
+- メタボローム解析
 - システム生物学・生体内ネットワーク
 - 科学データ解析における再現性と頑健性
 - 測定・解析方法の選択が科学的結論に与える影響
@@ -43,7 +44,7 @@
 
 *Human Skeletal Muscle Aging — RNA-seq Reanalysis*
 
-[Repository](https://github.com/Respice001/skeletal-muscle-aging-rnaseq) | [研究報告書（PDF）](https://github.com/Respice001/skeletal-muscle-aging-rnaseq/blob/main/report.pdf)
+[Repository](https://github.com/Respice001/skeletal-muscle-aging-rnaseq) | [個人研究成果（PDF）](https://github.com/Respice001/skeletal-muscle-aging-rnaseq/blob/main/report.pdf)
 
 公開されているヒト骨格筋RNA-seqデータを用いた個人研究です。
 
